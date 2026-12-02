@@ -1,0 +1,735 @@
+{
+  "dataset_summary": {
+    "total_raw_records": 119390,
+    "valid_records_after_zero_guest_filter": 119210,
+    "overall_cancellation_rate": 0.3708,
+    "overall_noshow_rate": 0.0101,
+    "total_noshows": 1206,
+    "date_range": "2015-07-01 to 2017-08-31",
+    "note": "Historical statistics computed from hotel_bookings.csv (ADR values clipped to [0, 1000] and treated as estimated room revenue only)."
+  },
+  "monthly_seasonality": [
+    {
+      "arrival_month_num": 1,
+      "arrival_date_month": "January",
+      "hotel": "City Hotel",
+      "total_bookings": 3730,
+      "canceled_bookings": 1481,
+      "completed_bookings": 2249,
+      "avg_adr": 82.75,
+      "avg_lead_time": 56.7,
+      "estimated_revenue": 527545.32,
+      "cancellation_rate": 0.3971
+    },
+    {
+      "arrival_month_num": 1,
+      "arrival_date_month": "January",
+      "hotel": "Resort Hotel",
+      "total_bookings": 2191,
+      "canceled_bookings": 325,
+      "completed_bookings": 1866,
+      "avg_adr": 49.51,
+      "avg_lead_time": 26.1,
+      "estimated_revenue": 248743.86,
+      "cancellation_rate": 0.1483
+    },
+    {
+      "arrival_month_num": 2,
+      "arrival_date_month": "February",
+      "hotel": "City Hotel",
+      "total_bookings": 4950,
+      "canceled_bookings": 1899,
+      "completed_bookings": 3051,
+      "avg_adr": 85.33,
+      "avg_lead_time": 53.0,
+      "estimated_revenue": 768011.97,
+      "cancellation_rate": 0.3836
+    },
+    {
+      "arrival_month_num": 2,
+      "arrival_date_month": "February",
+      "hotel": "Resort Hotel",
+      "total_bookings": 3102,
+      "canceled_bookings": 794,
+      "completed_bookings": 2308,
+      "avg_adr": 55.19,
+      "avg_lead_time": 39.9,
+      "estimated_revenue": 378654.74,
+      "cancellation_rate": 0.256
+    },
+    {
+      "arrival_month_num": 3,
+      "arrival_date_month": "March",
+      "hotel": "City Hotel",
+      "total_bookings": 6434,
+      "canceled_bookings": 2385,
+      "completed_bookings": 4049,
+      "avg_adr": 92.29,
+      "avg_lead_time": 73.4,
+      "estimated_revenue": 1096225.92,
+      "cancellation_rate": 0.3707
+    },
+    {
+      "arrival_month_num": 3,
+      "arrival_date_month": "March",
+      "hotel": "Resort Hotel",
+      "total_bookings": 3334,
+      "canceled_bookings": 763,
+      "completed_bookings": 2571,
+      "avg_adr": 57.56,
+      "avg_lead_time": 64.3,
+      "estimated_revenue": 555560.23,
+      "cancellation_rate": 0.2289
+    },
+    {
+      "arrival_month_num": 4,
+      "arrival_date_month": "April",
+      "hotel": "City Hotel",
+      "total_bookings": 7469,
+      "canceled_bookings": 3459,
+      "completed_bookings": 4010,
+      "avg_adr": 111.4,
+      "avg_lead_time": 99.2,
+      "estimated_revenue": 1369078.81,
+      "cancellation_rate": 0.4631
+    },
+    {
+      "arrival_month_num": 4,
+      "arrival_date_month": "April",
+      "hotel": "Resort Hotel",
+      "total_bookings": 3609,
+      "canceled_bookings": 1059,
+      "completed_bookings": 2550,
+      "avg_adr": 77.85,
+      "avg_lead_time": 85.9,
+      "estimated_revenue": 729959.91,
+      "cancellation_rate": 0.2934
+    },
+    {
+      "arrival_month_num": 5,
+      "arrival_date_month": "May",
+      "hotel": "City Hotel",
+      "total_bookings": 8221,
+      "canceled_bookings": 3653,
+      "completed_bookings": 4568,
+      "avg_adr": 121.76,
+      "avg_lead_time": 116.3,
+      "estimated_revenue": 1568813.33,
+      "cancellation_rate": 0.4443
+    },
+    {
+      "arrival_month_num": 5,
+      "arrival_date_month": "May",
+      "hotel": "Resort Hotel",
+      "total_bookings": 3559,
+      "canceled_bookings": 1024,
+      "completed_bookings": 2535,
+      "avg_adr": 78.76,
+      "avg_lead_time": 121.1,
+      "estimated_revenue": 825589.87,
+      "cancellation_rate": 0.2877
+    },
+    {
+      "arrival_month_num": 6,
+      "arrival_date_month": "June",
+      "hotel": "City Hotel",
+      "total_bookings": 7885,
+      "canceled_bookings": 3527,
+      "completed_bookings": 4358,
+      "avg_adr": 119.19,
+      "avg_lead_time": 124.4,
+      "estimated_revenue": 1467116.27,
+      "cancellation_rate": 0.4473
+    },
+    {
+      "arrival_month_num": 6,
+      "arrival_date_month": "June",
+      "hotel": "Resort Hotel",
+      "total_bookings": 3044,
+      "canceled_bookings": 1007,
+      "completed_bookings": 2037,
+      "avg_adr": 110.48,
+      "avg_lead_time": 138.4,
+      "estimated_revenue": 1115422.25,
+      "cancellation_rate": 0.3308
+    },
+    {
+      "arrival_month_num": 7,
+      "arrival_date_month": "July",
+      "hotel": "City Hotel",
+      "total_bookings": 8071,
+      "canceled_bookings": 3301,
+      "completed_bookings": 4770,
+      "avg_adr": 110.95,
+      "avg_lead_time": 153.6,
+      "estimated_revenue": 1685427.25,
+      "cancellation_rate": 0.409
+    },
+    {
+      "arrival_month_num": 7,
+      "arrival_date_month": "July",
+      "hotel": "Resort Hotel",
+      "total_bookings": 4573,
+      "canceled_bookings": 1436,
+      "completed_bookings": 3137,
+      "avg_adr": 155.18,
+      "avg_lead_time": 105.8,
+      "estimated_revenue": 2414119.49,
+      "cancellation_rate": 0.314
+    },
+    {
+      "arrival_month_num": 8,
+      "arrival_date_month": "August",
+      "hotel": "City Hotel",
+      "total_bookings": 8967,
+      "canceled_bookings": 3600,
+      "completed_bookings": 5367,
+      "avg_adr": 114.86,
+      "avg_lead_time": 130.9,
+      "estimated_revenue": 1976431.85,
+      "cancellation_rate": 0.4015
+    },
+    {
+      "arrival_month_num": 8,
+      "arrival_date_month": "August",
+      "hotel": "Resort Hotel",
+      "total_bookings": 4894,
+      "canceled_bookings": 1637,
+      "completed_bookings": 3257,
+      "avg_adr": 186.79,
+      "avg_lead_time": 103.5,
+      "estimated_revenue": 2939056.61,
+      "cancellation_rate": 0.3345
+    },
+    {
+      "arrival_month_num": 9,
+      "arrival_date_month": "September",
+      "hotel": "City Hotel",
+      "total_bookings": 7392,
+      "canceled_bookings": 3109,
+      "completed_bookings": 4283,
+      "avg_adr": 110.12,
+      "avg_lead_time": 127.9,
+      "estimated_revenue": 1358625.97,
+      "cancellation_rate": 0.4206
+    },
+    {
+      "arrival_month_num": 9,
+      "arrival_date_month": "September",
+      "hotel": "Resort Hotel",
+      "total_bookings": 3108,
+      "canceled_bookings": 1006,
+      "completed_bookings": 2102,
+      "avg_adr": 93.25,
+      "avg_lead_time": 157.7,
+      "estimated_revenue": 984942.05,
+      "cancellation_rate": 0.3237
+    },
+    {
+      "arrival_month_num": 10,
+      "arrival_date_month": "October",
+      "hotel": "City Hotel",
+      "total_bookings": 7594,
+      "canceled_bookings": 3268,
+      "completed_bookings": 4326,
+      "avg_adr": 100.12,
+      "avg_lead_time": 125.9,
+      "estimated_revenue": 1241013.13,
+      "cancellation_rate": 0.4303
+    },
+    {
+      "arrival_month_num": 10,
+      "arrival_date_month": "October",
+      "hotel": "Resort Hotel",
+      "total_bookings": 3553,
+      "canceled_bookings": 978,
+      "completed_bookings": 2575,
+      "avg_adr": 62.13,
+      "avg_lead_time": 116.9,
+      "estimated_revenue": 615803.59,
+      "cancellation_rate": 0.2753
+    },
+    {
+      "arrival_month_num": 11,
+      "arrival_date_month": "November",
+      "hotel": "City Hotel",
+      "total_bookings": 4336,
+      "canceled_bookings": 1660,
+      "completed_bookings": 2676,
+      "avg_adr": 88.37,
+      "avg_lead_time": 94.4,
+      "estimated_revenue": 685683.12,
+      "cancellation_rate": 0.3828
+    },
+    {
+      "arrival_month_num": 11,
+      "arrival_date_month": "November",
+      "hotel": "Resort Hotel",
+      "total_bookings": 2435,
+      "canceled_bookings": 460,
+      "completed_bookings": 1975,
+      "avg_adr": 48.31,
+      "avg_lead_time": 45.4,
+      "estimated_revenue": 348109.87,
+      "cancellation_rate": 0.1889
+    },
+    {
+      "arrival_month_num": 12,
+      "arrival_date_month": "December",
+      "hotel": "City Hotel",
+      "total_bookings": 4114,
+      "canceled_bookings": 1737,
+      "completed_bookings": 2377,
+      "avg_adr": 89.21,
+      "avg_lead_time": 85.0,
+      "estimated_revenue": 641369.06,
+      "cancellation_rate": 0.4222
+    },
+    {
+      "arrival_month_num": 12,
+      "arrival_date_month": "December",
+      "hotel": "Resort Hotel",
+      "total_bookings": 2645,
+      "canceled_bookings": 631,
+      "completed_bookings": 2014,
+      "avg_adr": 69.05,
+      "avg_lead_time": 56.0,
+      "estimated_revenue": 445671.56,
+      "cancellation_rate": 0.2386
+    }
+  ],
+  "yearly_summary": [
+    {
+      "arrival_date_year": 2015,
+      "hotel": "City Hotel",
+      "total_bookings": 13658,
+      "canceled_bookings": 6003,
+      "noshow_bookings": 122,
+      "avg_adr": 86.01,
+      "estimated_revenue": 1894305.54,
+      "cancellation_rate": 0.4395
+    },
+    {
+      "arrival_date_year": 2015,
+      "hotel": "Resort Hotel",
+      "total_bookings": 8309,
+      "canceled_bookings": 2138,
+      "noshow_bookings": 69,
+      "avg_adr": 89.41,
+      "estimated_revenue": 2617235.57,
+      "cancellation_rate": 0.2573
+    },
+    {
+      "arrival_date_year": 2016,
+      "hotel": "City Hotel",
+      "total_bookings": 38059,
+      "canceled_bookings": 15396,
+      "noshow_bookings": 554,
+      "avg_adr": 103.56,
+      "estimated_revenue": 6855611.85,
+      "cancellation_rate": 0.4045
+    },
+    {
+      "arrival_date_year": 2016,
+      "hotel": "Resort Hotel",
+      "total_bookings": 18564,
+      "canceled_bookings": 4928,
+      "noshow_bookings": 113,
+      "avg_adr": 87.74,
+      "estimated_revenue": 4811093.43,
+      "cancellation_rate": 0.2655
+    },
+    {
+      "arrival_date_year": 2017,
+      "hotel": "City Hotel",
+      "total_bookings": 27446,
+      "canceled_bookings": 11680,
+      "noshow_bookings": 239,
+      "avg_adr": 117.74,
+      "estimated_revenue": 5635424.61,
+      "cancellation_rate": 0.4256
+    },
+    {
+      "arrival_date_year": 2017,
+      "hotel": "Resort Hotel",
+      "total_bookings": 13174,
+      "canceled_bookings": 4054,
+      "noshow_bookings": 109,
+      "avg_adr": 108.7,
+      "estimated_revenue": 4173305.03,
+      "cancellation_rate": 0.3077
+    }
+  ],
+  "seasonal_summary": [
+    {
+      "arrival_season": "Autumn",
+      "hotel": "City Hotel",
+      "total_bookings": 19322,
+      "canceled_bookings": 8037,
+      "avg_adr": 101.31,
+      "avg_lead_time": 119.6,
+      "cancellation_rate": 0.416
+    },
+    {
+      "arrival_season": "Autumn",
+      "hotel": "Resort Hotel",
+      "total_bookings": 9096,
+      "canceled_bookings": 2444,
+      "avg_adr": 69.07,
+      "avg_lead_time": 111.7,
+      "cancellation_rate": 0.2687
+    },
+    {
+      "arrival_season": "Spring",
+      "hotel": "City Hotel",
+      "total_bookings": 22124,
+      "canceled_bookings": 9497,
+      "avg_adr": 109.69,
+      "avg_lead_time": 98.0,
+      "cancellation_rate": 0.4293
+    },
+    {
+      "arrival_season": "Spring",
+      "hotel": "Resort Hotel",
+      "total_bookings": 10502,
+      "canceled_bookings": 2846,
+      "avg_adr": 71.72,
+      "avg_lead_time": 90.9,
+      "cancellation_rate": 0.271
+    },
+    {
+      "arrival_season": "Summer",
+      "hotel": "City Hotel",
+      "total_bookings": 24923,
+      "canceled_bookings": 10428,
+      "avg_adr": 114.96,
+      "avg_lead_time": 136.2,
+      "cancellation_rate": 0.4184
+    },
+    {
+      "arrival_season": "Summer",
+      "hotel": "Resort Hotel",
+      "total_bookings": 12511,
+      "canceled_bookings": 4080,
+      "avg_adr": 156.67,
+      "avg_lead_time": 112.8,
+      "cancellation_rate": 0.3261
+    },
+    {
+      "arrival_season": "Winter",
+      "hotel": "City Hotel",
+      "total_bookings": 12794,
+      "canceled_bookings": 5117,
+      "avg_adr": 85.83,
+      "avg_lead_time": 64.3,
+      "cancellation_rate": 0.4
+    },
+    {
+      "arrival_season": "Winter",
+      "hotel": "Resort Hotel",
+      "total_bookings": 7938,
+      "canceled_bookings": 1750,
+      "avg_adr": 58.24,
+      "avg_lead_time": 41.5,
+      "cancellation_rate": 0.2205
+    }
+  ],
+  "market_segment_summary": [
+    {
+      "market_segment": "Online TA",
+      "total_bookings": 56408,
+      "canceled_bookings": 20735,
+      "noshow_bookings": 590,
+      "avg_adr": 117.32,
+      "avg_lead_time": 83.1,
+      "cancellation_rate": 0.3676
+    },
+    {
+      "market_segment": "Offline TA/TO",
+      "total_bookings": 24182,
+      "canceled_bookings": 8302,
+      "noshow_bookings": 231,
+      "avg_adr": 87.3,
+      "avg_lead_time": 135.1,
+      "cancellation_rate": 0.3433
+    },
+    {
+      "market_segment": "Groups",
+      "total_bookings": 19791,
+      "canceled_bookings": 12094,
+      "noshow_bookings": 74,
+      "avg_adr": 79.56,
+      "avg_lead_time": 187.1,
+      "cancellation_rate": 0.6111
+    },
+    {
+      "market_segment": "Direct",
+      "total_bookings": 12582,
+      "canceled_bookings": 1934,
+      "noshow_bookings": 212,
+      "avg_adr": 115.63,
+      "avg_lead_time": 49.9,
+      "cancellation_rate": 0.1537
+    },
+    {
+      "market_segment": "Corporate",
+      "total_bookings": 5282,
+      "canceled_bookings": 991,
+      "noshow_bookings": 76,
+      "avg_adr": 69.53,
+      "avg_lead_time": 22.1,
+      "cancellation_rate": 0.1876
+    },
+    {
+      "market_segment": "Complementary",
+      "total_bookings": 728,
+      "canceled_bookings": 89,
+      "noshow_bookings": 12,
+      "avg_adr": 2.95,
+      "avg_lead_time": 13.6,
+      "cancellation_rate": 0.1223
+    },
+    {
+      "market_segment": "Aviation",
+      "total_bookings": 235,
+      "canceled_bookings": 52,
+      "noshow_bookings": 11,
+      "avg_adr": 100.99,
+      "avg_lead_time": 4.5,
+      "cancellation_rate": 0.2213
+    },
+    {
+      "market_segment": "Undefined",
+      "total_bookings": 2,
+      "canceled_bookings": 2,
+      "noshow_bookings": 0,
+      "avg_adr": 15.0,
+      "avg_lead_time": 1.5,
+      "cancellation_rate": 1.0
+    }
+  ],
+  "customer_type_summary": [
+    {
+      "customer_type": "Transient",
+      "total_bookings": 89476,
+      "canceled_bookings": 36494,
+      "avg_adr": 107.11,
+      "cancellation_rate": 0.4079
+    },
+    {
+      "customer_type": "Transient-Party",
+      "total_bookings": 25088,
+      "canceled_bookings": 6385,
+      "avg_adr": 86.2,
+      "cancellation_rate": 0.2545
+    },
+    {
+      "customer_type": "Contract",
+      "total_bookings": 4072,
+      "canceled_bookings": 1262,
+      "avg_adr": 87.64,
+      "cancellation_rate": 0.3099
+    },
+    {
+      "customer_type": "Group",
+      "total_bookings": 574,
+      "canceled_bookings": 58,
+      "avg_adr": 83.91,
+      "cancellation_rate": 0.101
+    }
+  ],
+  "lead_time_buckets": [
+    {
+      "lead_time_bucket": "0-7 days",
+      "total_bookings": 19635,
+      "canceled_bookings": 1885,
+      "noshow_bookings": 346,
+      "cancellation_rate": 0.096
+    },
+    {
+      "lead_time_bucket": "8-30 days",
+      "total_bookings": 18945,
+      "canceled_bookings": 5283,
+      "noshow_bookings": 265,
+      "cancellation_rate": 0.2789
+    },
+    {
+      "lead_time_bucket": "31-90 days",
+      "total_bookings": 29529,
+      "canceled_bookings": 11141,
+      "noshow_bookings": 265,
+      "cancellation_rate": 0.3773
+    },
+    {
+      "lead_time_bucket": "91-180 days",
+      "total_bookings": 26420,
+      "canceled_bookings": 11819,
+      "noshow_bookings": 252,
+      "cancellation_rate": 0.4474
+    },
+    {
+      "lead_time_bucket": "180+ days",
+      "total_bookings": 24681,
+      "canceled_bookings": 14071,
+      "noshow_bookings": 78,
+      "cancellation_rate": 0.5701
+    }
+  ],
+  "room_type_summary": [
+    {
+      "reserved_room_type": "A",
+      "total_bookings": 85873,
+      "canceled_bookings": 33625,
+      "avg_adr": 90.86,
+      "cancellation_rate": 0.3916
+    },
+    {
+      "reserved_room_type": "D",
+      "total_bookings": 19179,
+      "canceled_bookings": 6101,
+      "avg_adr": 120.81,
+      "cancellation_rate": 0.3181
+    },
+    {
+      "reserved_room_type": "E",
+      "total_bookings": 6519,
+      "canceled_bookings": 1908,
+      "avg_adr": 124.78,
+      "cancellation_rate": 0.2927
+    },
+    {
+      "reserved_room_type": "F",
+      "total_bookings": 2894,
+      "canceled_bookings": 880,
+      "avg_adr": 167.86,
+      "cancellation_rate": 0.3041
+    },
+    {
+      "reserved_room_type": "G",
+      "total_bookings": 2092,
+      "canceled_bookings": 763,
+      "avg_adr": 176.16,
+      "cancellation_rate": 0.3647
+    },
+    {
+      "reserved_room_type": "B",
+      "total_bookings": 1115,
+      "canceled_bookings": 367,
+      "avg_adr": 90.55,
+      "cancellation_rate": 0.3291
+    },
+    {
+      "reserved_room_type": "C",
+      "total_bookings": 931,
+      "canceled_bookings": 308,
+      "avg_adr": 160.39,
+      "cancellation_rate": 0.3308
+    },
+    {
+      "reserved_room_type": "H",
+      "total_bookings": 601,
+      "canceled_bookings": 245,
+      "avg_adr": 188.22,
+      "cancellation_rate": 0.4077
+    },
+    {
+      "reserved_room_type": "L",
+      "total_bookings": 6,
+      "canceled_bookings": 2,
+      "avg_adr": 124.67,
+      "cancellation_rate": 0.3333
+    }
+  ],
+  "top_countries": [
+    {
+      "country_clean": "PRT",
+      "total_bookings": 48483,
+      "canceled_bookings": 27506,
+      "cancellation_rate": 0.5673
+    },
+    {
+      "country_clean": "GBR",
+      "total_bookings": 12120,
+      "canceled_bookings": 2452,
+      "cancellation_rate": 0.2023
+    },
+    {
+      "country_clean": "FRA",
+      "total_bookings": 10401,
+      "canceled_bookings": 1933,
+      "cancellation_rate": 0.1858
+    },
+    {
+      "country_clean": "ESP",
+      "total_bookings": 8560,
+      "canceled_bookings": 2177,
+      "cancellation_rate": 0.2543
+    },
+    {
+      "country_clean": "DEU",
+      "total_bookings": 7285,
+      "canceled_bookings": 1218,
+      "cancellation_rate": 0.1672
+    },
+    {
+      "country_clean": "ITA",
+      "total_bookings": 3761,
+      "canceled_bookings": 1333,
+      "cancellation_rate": 0.3544
+    },
+    {
+      "country_clean": "IRL",
+      "total_bookings": 3374,
+      "canceled_bookings": 832,
+      "cancellation_rate": 0.2466
+    },
+    {
+      "country_clean": "BEL",
+      "total_bookings": 2342,
+      "canceled_bookings": 474,
+      "cancellation_rate": 0.2024
+    },
+    {
+      "country_clean": "BRA",
+      "total_bookings": 2222,
+      "canceled_bookings": 830,
+      "cancellation_rate": 0.3735
+    },
+    {
+      "country_clean": "NLD",
+      "total_bookings": 2103,
+      "canceled_bookings": 387,
+      "cancellation_rate": 0.184
+    },
+    {
+      "country_clean": "USA",
+      "total_bookings": 2093,
+      "canceled_bookings": 501,
+      "cancellation_rate": 0.2394
+    },
+    {
+      "country_clean": "CHE",
+      "total_bookings": 1726,
+      "canceled_bookings": 428,
+      "cancellation_rate": 0.248
+    },
+    {
+      "country_clean": "CN",
+      "total_bookings": 1279,
+      "canceled_bookings": 254,
+      "cancellation_rate": 0.1986
+    },
+    {
+      "country_clean": "AUT",
+      "total_bookings": 1263,
+      "canceled_bookings": 230,
+      "cancellation_rate": 0.1821
+    },
+    {
+      "country_clean": "SWE",
+      "total_bookings": 1020,
+      "canceled_bookings": 227,
+      "cancellation_rate": 0.2225
+    }
+  ]
+}

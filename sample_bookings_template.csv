@@ -1,0 +1,6 @@
+hotel,lead_time,arrival_date_month,arrival_date_week_number,arrival_date_day_of_month,stays_in_weekend_nights,stays_in_week_nights,adults,children,babies,meal,country,market_segment,distribution_channel,is_repeated_guest,previous_cancellations,previous_bookings_not_canceled,reserved_room_type,deposit_type,customer_type,adr,required_car_parking_spaces,total_of_special_requests
+City Hotel,95,August,33,14,1,3,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,No Deposit,Transient,125.0,0,1
+Resort Hotel,12,October,41,10,2,2,2,1,0,HB,GBR,Direct,Direct,1,0,2,D,No Deposit,Transient,148.5,1,2
+City Hotel,180,July,29,20,0,4,2,0,0,BB,ESP,Online TA,TA/TO,0,1,0,A,No Deposit,Transient,135.0,0,0
+City Hotel,4,November,46,12,0,2,1,0,0,BB,FRA,Corporate,Corporate,1,0,3,A,No Deposit,Transient,98.0,0,1
+Resort Hotel,210,August,32,8,2,5,2,2,0,FB,DEU,Offline TA/TO,TA/TO,0,0,0,F,Non Refund,Transient-Party,210.0,0,0
